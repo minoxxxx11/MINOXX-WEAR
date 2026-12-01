@@ -1,0 +1,3 @@
+{ "nav": { "home": "Home", "shop": "Shop", "contact": "Contact", "account": "Account", "cart": "Cart" },
+  "home": { "newArrivals": "New arrivals", "shopNow": "Shop now", "empty": "No products yet. Add some from the admin dashboard." },
+  "common": { "currency": "DA", "language": "Language", "loading": "Loading…" } }

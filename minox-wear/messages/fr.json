@@ -1,0 +1,3 @@
+{ "nav": { "home": "Accueil", "shop": "Boutique", "contact": "Contact", "account": "Compte", "cart": "Panier" },
+  "home": { "newArrivals": "Nouveautés", "shopNow": "Acheter", "empty": "Aucun produit pour le moment. Ajoutez-en depuis le tableau de bord." },
+  "common": { "currency": "DA", "language": "Langue", "loading": "Chargement…" } }
